@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Otaku Orbit anime fan club sign-in and sign-up page">
+    <title>Otaku Orbit Anime Fan Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="brand">
+            <span class="logo">✦</span>
+            <span>OTAKU <b>ORBIT</b></span>
+        </div>
+        <h1>Otaku Orbit Anime Fan Club</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <ul>
+            <li class="home">
+                <a href="#welcome">Home</a>
+                <ul class="dropdown">
+                    <li><a href="#anime">Anime Picks</a></li>
+                    <li><a href="#auth">Join the Club</a></li>
+                    <li><a href="#others">Why Join</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#anime">Genre</a></li>
+            <li><a href="#others">Others</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <!-- Welcome section -->
+        <section class="welcome" id="welcome">
+            <div class="welcome-content">
+                <span class="kicker">YOUR ANIME FAN CLUB</span>
+                <h2>Find your<br><em>next favorite</em><br>anime.</h2>
+                <p>Watch, share, and connect with fans who love the same stories.</p>
+                <a href="#auth" class="button">Join the Orbit</a>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="section" id="about">
+            <h2>About Otaku Orbit</h2>
+            <p>Otaku Orbit is a simple online space for anime fans to keep their favorite shows close and meet their nakama.</p>
+        </section>
+
+        <!-- Anime cards -->
+        <section class="section" id="anime">
+            <h2>Anime Picks</h2>
+            <div class="anime-cards">
+                <div class="anime-card">
+                    <h3>Shonen Sprint</h3>
+                    <p>Action, adventure, and unforgettable heroes.</p>
+                </div>
+                <div class="anime-card">
+                    <h3>Slice of Life</h3>
+                    <p>Warm stories, quiet moments, and comfort anime.</p>
+                </div>
+                <div class="anime-card">
+                    <h3>Midnight Mystery</h3>
+                    <p>Dark clues, strange worlds, and fan theories.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Authentication forms -->
+        <section class="form-section" id="auth">
+            <div class="form-box">
+                <h2>Sign In</h2>
+                <form action="#auth" method="get">
+                    <label for="signin-username">Username or email</label>
+                    <input id="signin-username" name="username" type="text" placeholder="Enter username or email" required autocomplete="username">
+
+                    <label for="signin-password">Password</label>
+                    <input id="signin-password" name="password" type="password" placeholder="8+ characters" required minlength="8" maxlength="64" pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,64}" title="Use 8–64 characters with at least one letter and one number." autocomplete="current-password">
+
+                    <button type="submit">Sign In</button>
+                </form>
+            </div>
+
+            <div class="form-box">
+                <h2>Sign Up</h2>
+                <form action="#auth" method="get">
+                    <label for="signup-name">Name</label>
+                    <input id="signup-name" name="name" type="text" placeholder="Enter name" required autocomplete="name">
+
+                    <label for="signup-email">Email</label>
+                    <input id="signup-email" name="email" type="email" inputmode="email" placeholder="Enter email" required pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+([.][A-Za-z0-9-])+" title="Enter a valid email such as you@example.com." autocomplete="email">
+
+                    <label for="signup-password">Password</label>
+                    <input id="signup-password" name="new-password" type="password" placeholder="8+ characters" required minlength="8" maxlength="64" pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,64}" title="Use 8–64 characters with at least one letter and one number." autocomplete="new-password">
+
+                    <button type="submit">Sign Up</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Benefits section -->
+        <section class="section others" id="others">
+            <h2>Why Join Otaku Orbit?</h2>
+            <p>Keep your anime favorites organized.</p>
+            <p>Share recommendations with fellow fans.</p>
+            <p>Find a friendly community for every genre.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>Your Address: 24 Moonbeam Avenue, Shibuya Ward, Tokyo.</p>
+        <p>© 2026–2027. Register No. OO-042 - Web Technology Lab Batch 1.<br>All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
